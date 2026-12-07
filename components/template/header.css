@@ -1,11 +1,38 @@
 .header {
-    background-image: url(../../descarga.jpeg);
-    background-position: center;
-    margin: var(--espacio-grande);
-    padding: var(--espacio-mediano);
-    color: var(--color-encabezado);
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espacio-grande);
+    color: var(--color-texto-claro);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+    background-color: var(--color-encabezado);
+    background-image: url('../../descarga.jpeg');
+    background-size: auto;
+    background-position: center bottom;
+    background-repeat: repeat-x;
+}
+
+.header__logo {
+    color: var(--color-texto-claro);
+    font-weight: bold;
+    font-size: 1.4em;
+    text-decoration: none;
+}
+
+.nav__list {
+    display: flex;
+    gap: var(--espacio-mediano);
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .header__link {
-    color: var(--color-encabezado);
+    color: var(--color-texto-claro);
+    text-decoration: none;
+}
+
+.header__link:hover {
+    text-decoration: underline;
 }

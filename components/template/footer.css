@@ -1,9 +1,26 @@
 .footer {
-    color: var(--color-primario);
-    margin: var(--espacio-grande);
-    padding: var(--espacio-mediano);
+    grid-area: footer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espacio-mediano) var(--espacio-grande);
+    background-color: var(--color-terciario);
+    color: var(--color-texto-claro);
+}
+
+.footer__list {
+    display: flex;
+    gap: var(--espacio-mediano);
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .footer__link {
-    color: var(--color-terciario);
+    color: var(--color-secundario);
+    text-decoration: none;
+}
+
+.footer__link:hover {
+    text-decoration: underline;
 }

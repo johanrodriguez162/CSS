@@ -1,4 +1,5 @@
 .card {
+    position: relative;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -16,6 +17,7 @@
 
 .card__description {
     flex-grow: 1;
+    color: var(--color-terciario);
 }
 
 .card__price {
@@ -38,4 +40,16 @@
 
 .card--destacada {
     border-color: var(--color-encabezado);
+}
+
+.card__badge {
+    position: absolute;
+    top: var(--espacio-mediano);
+    right: var(--espacio-mediano);
+    padding: 4px var(--espacio-mediano);
+    background-color: var(--color-encabezado);
+    color: var(--color-texto-claro);
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 999px;
 }

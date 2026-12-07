@@ -1,18 +1,18 @@
 .sidebar {
-    color: var(--color-primario);
-    margin: var(--espacio-grande);
+    grid-area: sidebar;
     padding: var(--espacio-mediano);
 }
 
 .sidebar__title {
+    margin-top: 0;
     color: var(--color-primario);
 }
 
 .sidebar__list {
-    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-pequeno);
+    margin: 0;
     padding: 0;
-}
-
-.sidebar__item {
-    margin-bottom: var(--espacio-pequeno);
+    list-style: none;
 }
